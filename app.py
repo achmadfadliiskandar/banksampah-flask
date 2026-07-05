@@ -11,7 +11,7 @@ app = Flask(__name__)
 CORS(app) # <--- Mengizinkan Laravel & HP menembak Flask
 
 # ========================================================
-# 1. ARSITEKTUR YANG SUDAH TERBUKTI SUKSES TADI SORE
+# 1. ARSITEKTUR YANG DIBENTUK
 # ========================================================
 print("⏳ Membangun struktur arsitektur MobileNetV2...")
 base_model = MobileNetV2(input_shape=(224, 224, 3), include_top=False, weights=None)
@@ -25,7 +25,7 @@ model = tf.keras.Sequential([
 ])
 
 # ========================================================
-# 2. SUNTIKKAN BOBOT (.h5) YANG SUDAH BERHASIL NYEKAN 4/5 DATA
+# 2. BOBOT (.h5) YANG NYEKAN 4/5 DATA
 # ========================================================
 print("⏳ Memasukan bobot model.weights.h5...")
 model.load_weights('model.weights.h5') # <--- Pastikan file model.weights.h5 ada di folder!
